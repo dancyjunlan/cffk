@@ -5,7 +5,7 @@
 # CFFK
 
 <p align="center">
-  基于 Cloudflare Workers 的轻量级数字商品商城与管理后台
+  基于 Cloudflare Workers 的轻量级数字商品商城与管理后台 
 </p>
 
 <p align="center">
